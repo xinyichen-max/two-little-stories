@@ -1,0 +1,4 @@
+https://xinyichen-max.github.io/two-little-stories/
+
+这是公开演示网址。打开后点击 my notes，讲稿在独立窗口显示。
+离线使用请打开同一文件夹里的 two-little-stories.html。

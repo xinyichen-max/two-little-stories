@@ -12,6 +12,8 @@ COMIC 漫画窗口给观众看，MY NOTES 留在自己的电脑上。
 第12页：沟通、参考、耐心和相互理解，给双方带来新灵感。
 按自己的语速计时排练，控制在五分钟内。灰色操作提示和气泡不用全部重复念。
 
+公开网址：https://xinyichen-max.github.io/two-little-stories/
+
 文件：
 two-little-stories.html / index.html    完整的独立离线演示（内容相同）
 english-script.html / .txt             独立英文逐页讲稿
@@ -20,7 +22,7 @@ story-speaking-script.html / .txt      中英对照讲稿
 tv-setup.html / TV-SETUP.txt            HDMI / Type-C 连接电视与投屏步骤
 p5.min.js、p5-LICENSE.txt               p5.js 库及其许可证
 source/index.html、source/sketch.js    可编辑的网页和p5画稿源文件
-ONLINE-LINK.txt                        公开网址（发布完成后记录）
+ONLINE-LINK.txt                        公开网址
 
 第4页有小样沟通的设想，第10页可以拖动文字/图片数量和速度，第12页可以切换音乐的作用。
 没有音频播放、摄像头或实时音乐分析。小漫画是对真实经历的简化演绎，对白不是逐字实录。
