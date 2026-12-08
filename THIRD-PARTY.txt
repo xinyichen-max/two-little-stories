@@ -1,0 +1,6 @@
+p5.js 2.4.0
+Copyright: p5.js contributors and Processing Foundation.
+License: GNU LGPL 2.1; see p5-LICENSE.txt.
+Official source: https://github.com/processing/p5.js/tree/v2.4.0
+Library download: https://cdn.jsdelivr.net/npm/p5@2.4.0/lib/p5.min.js
+The vendor library is included unmodified.

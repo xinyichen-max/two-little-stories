@@ -1,0 +1,27 @@
+TWO LITTLE STORIES · 最终 p5.js 版
+
+双击 two-little-stories.html 打开漫画。它已内置 p5.js 2.4.0，可离线打开。
+建议用 Chrome。右上角 my notes 会打开独立的 MY NOTES 讲稿窗口。
+COMIC 漫画窗口给观众看，MY NOTES 留在自己的电脑上。
+在讲稿窗口里点“下一页”，漫画会同步翻页。
+不要用之前缓存的旧页面；请重新打开本文件夹里的网页。
+
+12页 · 英文正文406词。每页从对应段落的第一句开始念，念完就翻页。
+第9页：录音 → 感官过载的第一印象 → 提议主题、团队同意 → TouchDesigner文字艺术参考带来点子。
+第11页：希望别人理解自己的音乐，也体会到理解音乐创作者的想法有多难。
+第12页：沟通、参考、耐心和相互理解，给双方带来新灵感。
+按自己的语速计时排练，控制在五分钟内。灰色操作提示和气泡不用全部重复念。
+
+文件：
+two-little-stories.html / index.html    完整的独立离线演示（内容相同）
+english-script.html / .txt             独立英文逐页讲稿
+chinese-script.html / .txt             独立中文逐页讲稿
+story-speaking-script.html / .txt      中英对照讲稿
+tv-setup.html / TV-SETUP.txt            HDMI / Type-C 连接电视与投屏步骤
+p5.min.js、p5-LICENSE.txt               p5.js 库及其许可证
+source/index.html、source/sketch.js    可编辑的网页和p5画稿源文件
+ONLINE-LINK.txt                        公开网址（发布完成后记录）
+
+第4页有小样沟通的设想，第10页可以拖动文字/图片数量和速度，第12页可以切换音乐的作用。
+没有音频播放、摄像头或实时音乐分析。小漫画是对真实经历的简化演绎，对白不是逐字实录。
+演讲者小预览叠影已修复，每次翻页会清除旧画面。
